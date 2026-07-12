@@ -1,0 +1,47 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+}
+
+window {
+    background-color: rgba(30, 30, 46, 0.92);
+}
+
+button {
+    color: #CDD6F4;
+    background-color: rgba(49, 50, 68, 0.8);
+    border-radius: 16px;
+    border: 2px solid #45475A;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 25%;
+    margin: 20px;
+    font-size: 13px;
+    min-width: 120px;
+    min-height: 140px;
+}
+
+button:hover {
+    background-color: rgba(203, 166, 247, 0.3);
+    color: #CBA6F7;
+    border-color: #CBA6F7;
+}
+
+#lock {
+    background-image: url("/usr/share/wlogout/icons/lock.png");
+}
+
+#logout {
+    background-image: url("/usr/share/wlogout/icons/logout.png");
+}
+
+#suspend {
+    background-image: url("/usr/share/wlogout/icons/suspend.png");
+}
+
+#reboot {
+    background-image: url("/usr/share/wlogout/icons/reboot.png");
+}
+
+#shutdown {
+    background-image: url("/usr/share/wlogout/icons/shutdown.png");
+}
